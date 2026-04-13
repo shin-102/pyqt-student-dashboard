@@ -109,7 +109,7 @@ Before starting, ensure you have the following installed on your system:
 ### 1 — Clone the Repository
 Open your terminal (PowerShell, Command Prompt, or Terminal) and run:
 ```bash
-git clone [https://github.com/your-org/student-dashboard.git](https://github.com/your-org/student-dashboard.git)
+git clone [https://github.com/shin-102/pyqt-student-dashboard.git](https://github.com/shin-102/pyqt-student-dashboard.git)
 cd student-dashboard
 ```
 
