@@ -1,0 +1,17 @@
+[
+  {
+    "text": "Review chapter 3 notes",
+    "priority": "High",
+    "done": false
+  },
+  {
+    "text": "Submit math assignment",
+    "priority": "High",
+    "done": false
+  },
+  {
+    "text": "Read 20 pages of history",
+    "priority": "Medium",
+    "done": false
+  }
+]
